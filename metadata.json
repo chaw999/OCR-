@@ -1,0 +1,5 @@
+{
+  "name": "Mnemonic OCR Pro",
+  "description": "Professional OCR tool for extracting mnemonic phrases and general text from images with advanced preprocessing.",
+  "requestFramePermissions": []
+}
